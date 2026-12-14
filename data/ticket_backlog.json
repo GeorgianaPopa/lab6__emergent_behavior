@@ -1,0 +1,122 @@
+[
+  {
+    "id": "T01",
+    "title": "Open network.log in a new tab",
+    "category": "trivial",
+    "effort": 1,
+    "true_value": 1,
+    "failure_risk": 0.0
+  },
+  {
+    "id": "T02",
+    "title": "Check if server ping is alive",
+    "category": "trivial",
+    "effort": 1,
+    "true_value": 1,
+    "failure_risk": 0.0
+  },
+  {
+    "id": "T03",
+    "title": "Rename draft_v1.txt to draft_v2.txt",
+    "category": "trivial",
+    "effort": 1,
+    "true_value": 1,
+    "failure_risk": 0.0
+  },
+  {
+    "id": "T04",
+    "title": "Verify lab printer IP address in inventory sheet",
+    "category": "trivial",
+    "effort": 1,
+    "true_value": 1,
+    "failure_risk": 0.0
+  },
+  {
+    "id": "T05",
+    "title": "Archive yesterday's empty temp directory",
+    "category": "trivial",
+    "effort": 1,
+    "true_value": 1,
+    "failure_risk": 0.0
+  },
+  {
+    "id": "T06",
+    "title": "Reset password for ion.popescu@univ.ro",
+    "category": "standard",
+    "effort": 4,
+    "true_value": 5,
+    "failure_risk": 0.05
+  },
+  {
+    "id": "T07",
+    "title": "Configure Wi-Fi VLAN on room C204 laptop",
+    "category": "standard",
+    "effort": 4,
+    "true_value": 5,
+    "failure_risk": 0.10
+  },
+  {
+    "id": "T08",
+    "title": "Provision VPN credentials for new lab assistant",
+    "category": "standard",
+    "effort": 4,
+    "true_value": 5,
+    "failure_risk": 0.05
+  },
+  {
+    "id": "T09",
+    "title": "Update EShare Pro client on lecture hall PC",
+    "category": "standard",
+    "effort": 4,
+    "true_value": 5,
+    "failure_risk": 0.10
+  },
+  {
+    "id": "T10",
+    "title": "Renew TLS certificate on faculty intranet portal",
+    "category": "standard",
+    "effort": 4,
+    "true_value": 5,
+    "failure_risk": 0.12
+  },
+  {
+    "id": "T11",
+    "title": "Diagnose intermittent CT-308 thermal throttling on amphitheater CTouch display",
+    "category": "complex",
+    "effort": 9,
+    "true_value": 10,
+    "failure_risk": 0.35
+  },
+  {
+    "id": "T12",
+    "title": "Debug firewall port 443 routing for OTA firmware server",
+    "category": "complex",
+    "effort": 9,
+    "true_value": 10,
+    "failure_risk": 0.35
+  },
+  {
+    "id": "T13",
+    "title": "Migrate faculty SMTP relay to high-availability failover cluster",
+    "category": "complex",
+    "effort": 9,
+    "true_value": 10,
+    "failure_risk": 0.40
+  },
+  {
+    "id": "T14",
+    "title": "Investigate intermittent packet loss on core campus VLAN trunk",
+    "category": "complex",
+    "effort": 9,
+    "true_value": 10,
+    "failure_risk": 0.35
+  },
+  {
+    "id": "T15",
+    "title": "Patch zero-day kernel vulnerability on research GPU compute node",
+    "category": "complex",
+    "effort": 9,
+    "true_value": 10,
+    "failure_risk": 0.40
+  }
+]
